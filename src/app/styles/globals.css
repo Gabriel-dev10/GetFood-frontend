@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --background: #dcbd8f;
+  --foreground: #dcbd8f;
+  --font-sans: "Poppins", sans-serif;
+  --font-dancingScript: "Dancing Script", cursive;
+
+  /* Brand color tokens */
+  --color-brown-dark: #4e2010;
+  --color-brown-mid: #5c3a1e;
+  --color-brown-nav: #3e1e0a;
+  --color-brown-deep: #2a1810;
+  --color-gold: #c9a882;
+  --color-tan: #dcbd8f;
+  --color-tan-light: #e6c697;
+  --color-tan-mid: #c5b595;
+  --color-charcoal: #292929;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+
+.scrollbar-thin:hover::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.1) transparent;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s ease-out forwards;
+}
